@@ -2817,6 +2817,7 @@ LinkedIn: https://www.linkedin.com/in/thejustinbishop/
 
 
 
+
 ### Bitcoin Price Update
-Last updated: 2026-12-31 14:05:29 UTC
-Current price: $50,864.00 USD
+Last updated: 2026-12-31 23:17:17 UTC
+Current price: $49,263.00 USD
